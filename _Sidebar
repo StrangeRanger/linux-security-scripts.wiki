@@ -1,4 +1,0 @@
-* Hardening
-  * [Lynis Installer](hardening/lynis-installer.md)
-  * [Root Locker](hardening/root-locker.md)
-  * [SSHD](hardening/sshd.md

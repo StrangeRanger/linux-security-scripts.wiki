@@ -6,6 +6,6 @@ This repository is a collection of scripts designed to secure/harden Linux based
 
 Hardening:
 
-* [Lynis Installer](hardening/lynis-installer.md)
-* [Root Locker](hardening/root-locker.md)
-* [SSHD](hardening/sshd.md)
+* [[Lynis Installer]]
+* [[Root Locker]]
+* [[SSHD]]
