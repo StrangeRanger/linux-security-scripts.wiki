@@ -1,23 +1,25 @@
-# Lynis Installer
+# Introduction
 
-`lynis-installer.sh` is used to download a security tool called Lynis, designed to scan your system and identify parts of your system that can be modified to improve security.
+`lynis-installer.sh` downloads a security auditing tool called [Lynis](https://github.com/CISOfy/lynis), designed to scan a system and identify security issues, and provides recommendations on how to better secure it. Lynis, unless an error is encountered, will always be downloaded to the user's root directory (`/home/USERNAME/`).
 
-Example output: 
+Example output:
 
 ```txt
 We will now download lynis. Press [Enter] to continue.
-Changing working directory to ~/ranger...
+Changing working directory to '~/ranger'...
 Downloading lynis...
-fatal: destination path 'lynis' already exists and is not an empty directory.
+Cloning into 'lynis'...
+remote: Enumerating objects: 12977, done.
+remote: Total 12977 (delta 0), reused 0 (delta 0), pack-reused 12977
+Receiving objects: 100% (12977/12977), 6.56 MiB | 25.34 MiB/s, done.
+Resolving deltas: 100% (9559/9559), done.
 Changing ownership of lynis to root:root...
-To peform a system scan with lynis, execute the following command in the lynis root directory: sudo ./lynis audit system
 
 Lynis has been downloaded to your system
+To peform a system scan with lynis, execute the following command in the lynis root directory: sudo ./lynis audit system
 ```
 
 ## Change Log
-
-<hr>
 
 ### v1.0.2
 

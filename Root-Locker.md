@@ -1,6 +1,6 @@
-# Root Locker
+# Introduction
 
-`root-locker.sh` locks and removes the root account's password (if one is set). This prevents any user from being able to log into the account.
+`root-locker.sh` locks and removes the root account's password (if one is set). This prevents users from being able to log into root via `su`. Note that it doesn't not prevent users from becoming root via methods such as `sudo su`.
 
 Example output:
 
@@ -15,17 +15,11 @@ The root account has been locked
 
 ## Change Log
 
-<hr>
-
 ### v1.0.2
 
 Fixes
 
 * Fixed placement of `read -p "We will now disable the root account. Press [Enter] to continue."`
-
-Other
-
-* N/A
 
 <hr>
 

@@ -1,6 +1,6 @@
-# SSHD
+# Introduction
 
-`sshd.sh` modifies `/etc/ssh/sshd_conf` to harden sshd-server. You can see the list of settings that `sshd.sh` modifies, down below in the example output.
+`sshd.sh` hardens the sshd-server, by modifying it's configuration file (`sshd_config`). You can see the list of settings that are modified, down below in the example output.
 
 Example output:
 
@@ -34,8 +34,6 @@ NOTE: It is highly recommended to manually:
 ```
 
 ## Change Log
-
-<hr>
 
 ### v1.0.2
 
