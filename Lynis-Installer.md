@@ -6,7 +6,7 @@ Example output:
 
 ```txt
 We will now download lynis. Press [Enter] to continue.
-Changing working directory to '~/ranger'...
+Changing working directory to '/home/ranger'...
 Downloading lynis...
 Cloning into 'lynis'...
 remote: Enumerating objects: 12977, done.
@@ -16,10 +16,16 @@ Resolving deltas: 100% (9559/9559), done.
 Changing ownership of lynis to root:root...
 
 Lynis has been downloaded to your system
-To peform a system scan with lynis, execute the following command in the lynis root directory: sudo ./lynis audit system
+To perform a system scan with lynis, execute the following command in the lynis root directory: sudo ./lynis audit system
 ```
 
 ## Change Log
+
+### v1.0.3
+
+Changes
+
+* Fixed/updated some of the output text
 
 ### v1.0.2
 
@@ -37,7 +43,7 @@ Fixes
 
 Additions
 
-* Now prompts user before performing actions
+* Now prompts the user before performing actions
 
 Fixes
 
