@@ -27,6 +27,8 @@ Changes
 
 * Fixed/updated some of the output text
 
+<hr>
+
 ### v1.0.2
 
 Additions
