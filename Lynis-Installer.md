@@ -23,7 +23,7 @@ To perform a system scan with lynis, execute the following command in the lynis 
 
 ### v1.0.3 - 2020-12-01
 
-#### Changes
+#### Changed
 
 * Changed some of the output text
 * Changed commenting style
