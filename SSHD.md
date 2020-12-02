@@ -35,21 +35,33 @@ NOTE: It is highly recommended to manually:
 
 ## Change Log
 
-### v1.0.2
+### v1.0.3 - 2020-12-01
 
-Additions
+#### Changed
+
+* Changed commenting style
+
+#### Fixed
+
+* Added missing variable to 'echo', causing text color to stay cyan
+
+<hr>
+
+### v1.0.2 - N/A
+
+#### Added
 
 * Checks if `sshd_config` exists before attempting to modify the file
 
 <hr>
 
-### v1.0.1
+### v1.0.1 - N/A
 
-Additions
+#### Added
 
-* Now prompts user before performing actions
+* Now prompts the user before performing actions
 
-Fixes
+#### Fixed
 
 * Fixed script not wanting to run as root
 
