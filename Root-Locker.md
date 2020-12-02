@@ -15,14 +15,26 @@ The root account has been locked
 
 ## Change Log
 
-### v1.0.2
+### v1.0.3 - 2020-12-01
 
-Fixes
+#### Changed
 
-* Fixed placement of `read -p "We will now disable the root account. Press [Enter] to continue."`
+* Changed commenting style
+
+#### Fixed
+
+* Added missing variable to 'echo', causing text color to stay cyan
 
 <hr>
 
-### v1.0.0
+### v1.0.2 - N/A
+
+#### Changed
+
+* Changed placement of `read -p "We will now disable the root account. Press [Enter] to continue."`
+
+<hr>
+
+### v1.0.0 - N/A
 
 * Initial creation
