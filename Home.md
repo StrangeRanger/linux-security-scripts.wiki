@@ -4,8 +4,11 @@ This repository is a collection of scripts designed to help secure/harden Linux 
 
 ## Table of Contents
 
-Hardening:
+Auditing:
 
 * [[Lynis Installer]]
+
+Hardening:
+
 * [[Root Locker]]
 * [[SSHD]]
