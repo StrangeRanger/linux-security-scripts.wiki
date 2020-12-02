@@ -1,5 +1,6 @@
 * [[Home]]
-* Hardening
+* Auditing
   * [[Lynis Installer]]
+* Hardening
   * [[Root Locker]]
   * [[SSHD]]
