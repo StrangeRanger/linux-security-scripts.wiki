@@ -35,8 +35,8 @@ The root account has been locked
 
 #### Changed
 
-- Changed placement of `read -p "We will now disable the root account. Press [Enter] to continue."`
+- Changed placement of `read -p "We will now disable the root account. Press [Enter] to continue."`.
 
 ### v1.0.0 - N/A
 
-- Initial creation
+- Initial creation.
