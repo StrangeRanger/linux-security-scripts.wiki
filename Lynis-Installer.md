@@ -57,8 +57,6 @@ To perform a system scan with lynis, execute the following command in the lynis 
 
 - Fixed script not wanting to run as root
 
-<hr>
-
 ### v1.0.0 - N/A
 
 - Initial creation
