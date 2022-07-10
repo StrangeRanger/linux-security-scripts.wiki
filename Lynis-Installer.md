@@ -21,42 +21,44 @@ To perform a system scan with lynis, execute the following command in the lynis 
 
 ## Change Log
 
+### v1.0.4 - 2022-07-10
+
+#### Changed
+
+- Modified exit codes.
+
 ### v1.0.3 - 2020-12-01
 
 #### Changed
 
-* Changed some of the output text
+- Changed some of the output text.
 
 #### Fixed
 
-* Added missing variable to 'echo', causing text color to stay cyan
-
-<hr>
+- Added missing variable to `echo`, resulting in the text color to remain cyan.
 
 ### v1.0.2 - N/A
 
 #### Added
 
-* Added error catching when attempting to download lynis
+- Added error catching when attempting to download lynis
 
 #### Fixed
 
-* Fixed mistyped environmental variable from 'USER_SUDO' to 'SUDO_USER'
-
-<hr>
+- Fixed mistyped environmental variable from 'USER_SUDO' to 'SUDO_USER'
 
 ### v1.0.1 - N/A
 
 #### Added
 
-* Now prompts the user before performing actions
+- Now prompts the user before performing actions
 
 #### Fixed
 
-* Fixed script not wanting to run as root
+- Fixed script not wanting to run as root
 
 <hr>
 
 ### v1.0.0 - N/A
 
-* Initial creation
+- Initial creation
