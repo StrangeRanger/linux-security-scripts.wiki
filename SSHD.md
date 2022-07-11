@@ -47,7 +47,7 @@ It is highly recommended to manually:
 
 - Modified exit codes.
 - Modified the output text, depending on whether the specific configurations have already been set.
-- Update the flags and regex used by sed set the configurations.
+- Updated the flags and regex used by `sed` to set the configurations.
 
 ### v1.0.3 - 2020-12-01
 
