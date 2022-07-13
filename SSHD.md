@@ -35,6 +35,14 @@ It is highly recommended to manually:
 
 ## Change Log
 
+### v1.1.1 - 2022-07-13
+
+#### Changed
+
+- Changed how the variables used to change the color of output text, are formatted, in the hopes of increasing portability.
+- Exit codes beyond 1, were reverted back to 1.
+- Other efficiency changes.
+
 ### v1.1.0 - 2022-07-10
 
 #### Added
