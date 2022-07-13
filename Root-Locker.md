@@ -14,6 +14,13 @@ The root account has been locked
 
 ## Change Log
 
+### v1.0.5 - 2022-07-13
+
+#### Changed
+
+- Changed how the variables used to change the color of output text, are formatted, in the hopes of increasing portability.
+- Exit codes beyond 1, were reverted back to 1.
+
 ### v1.0.4 - 2022-07-10
 
 #### Changed
