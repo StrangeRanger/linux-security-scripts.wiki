@@ -1,6 +1,6 @@
 # Introduction
 
-`lynis-installer.sh` downloads a security auditing tool called [Lynis](https://github.com/CISOfy/lynis), designed to scan a system and identify security issues, and provides recommendations on how to better secure it. Lynis, unless an error is encountered, will always be downloaded to the user's root directory (`/home/USERNAME/`).
+`lynis-installer` downloads a security auditing tool called [Lynis](https://github.com/CISOfy/lynis), designed to scan a system and identify security issues, and provides recommendations on how to better secure it. Lynis, unless an error is encountered, will always be downloaded to the user's root directory (`/home/USERNAME/`).
 
 Example output:
 
