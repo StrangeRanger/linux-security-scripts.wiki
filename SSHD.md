@@ -1,6 +1,6 @@
 # Introduction
 
-`sshd.sh` hardens the sshd-server, by modifying it's configuration file (`sshd_config`). You can see the list of settings that are modified, down below in the example output.
+`sshd` hardens the sshd-server, by modifying it's configuration file (`sshd_config`). You can see the list of settings that are modified, down below in the example output.
 
 Example output:
 
